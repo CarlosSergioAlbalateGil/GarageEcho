@@ -1,10 +1,10 @@
-# IRS 2027 Parking Radar–LiDAR Geometric Classification Benchmark (v1.0.0)
+# GarageEcho: 3D Radar Point Clouds from an Underground Garage (v1.0.0)
 
 [![License: CC BY 4.0](https://img.shields.io/badge/Data_License-CC_BY_4.0-lightgrey.svg)](LICENSE)
 [![License: MIT](https://img.shields.io/badge/Code_License-MIT-blue.svg)](LICENSE)
 [![FAIR](https://img.shields.io/badge/Metadata-FAIR_%2B_Croissant_1.0-green.svg)](croissant.json)
 
-Compact, self-contained, FAIR-compliant benchmark accompanying the IRS 2027 paper:
+Compact, self-contained, FAIR-compliant 77 GHz underground-garage radar point-cloud dataset (**GarageEcho**) accompanying the companion IRS 2027 benchmark study:
 
 > **Synthetic-to-Measured Sequential Classification of LiDAR-Localized Parking Radar Crops with Geometric Descriptors**  
 > Carlos Albalate, Carlos Villena-Jiménez, Saúl Fenollosa, Narcis Cardona  
@@ -38,7 +38,7 @@ Run `python devkit/demo_viewer.py --seq seq_01_single_01 --show` (or `--save doc
 Give this prompt to **any AI coding assistant** (ChatGPT / Codex, Claude, Gemini, Cursor, GitHub Copilot, Antigravity, etc.) to automatically clone, verify, and visualize the dataset (also saved in [AI_QUICKSTART_PROMPT.md](AI_QUICKSTART_PROMPT.md)):
 
 ```text
-Clone the IRS 2027 Parking Radar-LiDAR Geometric Classification Benchmark from:
+Clone the GarageEcho dataset (3D Radar Point Clouds from an Underground Garage) from:
 https://github.com/CarlosSergioAlbalateGil/Parking-Radar-Benchmark.git
 
 Once cloned, please do the following steps:
@@ -70,8 +70,8 @@ Once cloned, please do the following steps:
 ## 4. Repository Structure
 
 ```text
-Parking-Radar-Benchmark/
-├── README.md                    # Benchmark overview, demo previews & AI prompt
+GarageEcho/
+├── README.md                    # Dataset overview, demo previews & AI prompt
 ├── AI_QUICKSTART_PROMPT.md      # Standalone copy-paste prompt for any AI assistant
 ├── DATASHEET.md                 # Gebru et al. (2021) 7-section Datasheet for Datasets
 ├── LICENSE                      # CC-BY-4.0 (data) + MIT (devkit code)

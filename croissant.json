@@ -27,8 +27,8 @@
   },
   "@type": "sc:Dataset",
   "conformsTo": "http://mlcommons.org/croissant/1.0",
-  "name": "irs2027_parking_radar_benchmark_v1",
-  "description": "Compact FAIR benchmark for synthetic-to-measured sequential classification of LiDAR-localized 77 GHz automotive radar point-cloud crops using nine spatial geometric descriptors.",
+  "name": "GarageEcho",
+  "description": "GarageEcho: 3D Radar Point Clouds from an Underground Garage — compact FAIR-compliant 77 GHz cascade radar point-cloud dataset and geometric classification benchmark.",
   "version": "1.0.0",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "creator": [

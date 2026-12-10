@@ -1,5 +1,5 @@
 {
-  "name": "IRS 2027 Parking Radar-LiDAR Geometric Classification Benchmark",
+  "name": "GarageEcho: 3D Radar Point Clouds from an Underground Garage",
   "version": "1.0.0",
   "license": {
     "data": "CC-BY-4.0",

@@ -1,4 +1,4 @@
-# Datasheet for Datasets: IRS 2027 Parking Radar–LiDAR Geometric Classification Benchmark
+# Datasheet for Datasets: GarageEcho — 3D Radar Point Clouds from an Underground Garage
 
 Following Gebru et al., *"Datasheets for Datasets"*, Communications of the ACM, 64(12), 2021.
 

@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "Measured Sequential Parking Radar Benchmark Schema",
+  "title": "GarageEcho Measured Sequential Radar Schema",
   "objects_manifest_csv": {
     "columns": {
       "object_uid": "Unique object identifier (<seq_id>__id<NNNN>)",

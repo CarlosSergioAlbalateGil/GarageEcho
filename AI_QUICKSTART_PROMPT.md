@@ -1,11 +1,11 @@
 # AI Assistant Quickstart Prompt
 
-Copy and paste the prompt below into **any AI coding assistant** (ChatGPT / Codex, Claude, Gemini, Cursor, GitHub Copilot, Antigravity, etc.) to automatically clone, verify, and visualize the **IRS 2027 Parking Radar–LiDAR Geometric Classification Benchmark**—including both the labeled in-box object crops (`car`, `column`, `wall`) and the unused out-of-box background radar returns (`outside_box`):
+Copy and paste the prompt below into **any AI coding assistant** (ChatGPT / Codex, Claude, Gemini, Cursor, GitHub Copilot, Antigravity, etc.) to automatically clone, verify, and visualize **GarageEcho: 3D Radar Point Clouds from an Underground Garage**—including both the labeled in-box object crops (`car`, `column`, `wall`) and the unused out-of-box background radar returns (`outside_box`):
 
 ---
 
 ```text
-Clone the IRS 2027 Parking Radar-LiDAR Geometric Classification Benchmark from:
+Clone the GarageEcho dataset (3D Radar Point Clouds from an Underground Garage) from:
 https://github.com/CarlosSergioAlbalateGil/Parking-Radar-Benchmark.git
 
 Once cloned, please do the following steps:

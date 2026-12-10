@@ -1,4 +1,4 @@
-"""Standalone end-to-end verification suite for IRS 2027 Parking Radar Benchmark (v1.0.0).
+"""Standalone end-to-end verification suite for GarageEcho (v1.0.0).
 
 Checks:
 1. Cryptographic SHA-256 integrity of every file listed in SHA256SUMS.txt.

@@ -268,7 +268,7 @@ def plot_synthetic_vs_measured(plt):
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="IRS 2027 Parking Radar Benchmark Demo Viewer")
+    parser = argparse.ArgumentParser(description="GarageEcho Demo Viewer")
     parser.add_argument("--seq", default="seq_01_single_01", help="Sequence ID (e.g. seq_01_single_01 .. seq_14_dual_04)")
     parser.add_argument("--save", type=Path, default=None, help="Directory to save PNG demo renders")
     parser.add_argument("--show", action="store_true", help="Open interactive Matplotlib windows")

@@ -1,6 +1,6 @@
 cff-version: 1.2.0
-message: "If you use this benchmark dataset or devkit, please cite the accompanying IRS 2027 paper."
-title: "IRS 2027 Parking Radar-LiDAR Geometric Classification Benchmark"
+message: "If you use GarageEcho or its devkit, please cite the dataset and accompanying IRS 2027 paper."
+title: "GarageEcho: 3D Radar Point Clouds from an Underground Garage"
 version: "1.0.0"
 date-released: "2027-06-02"
 license: CC-BY-4.0
