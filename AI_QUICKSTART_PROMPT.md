@@ -6,7 +6,7 @@ Copy and paste the prompt below into **any AI coding assistant** (ChatGPT / Code
 
 ```text
 Clone the GarageEcho dataset (3D Radar Point Clouds from an Underground Garage) from:
-https://github.com/CarlosSergioAlbalateGil/Parking-Radar-Benchmark.git
+https://github.com/CarlosSergioAlbalateGil/GarageEcho.git
 
 Once cloned, please do the following steps:
 1. Create or use a Python 3.10+ environment and install `numpy` and `matplotlib` (`pip install -r devkit/requirements.txt matplotlib`).
